@@ -1,386 +1,386 @@
 [[LLD]]
 arch = "aarch64"
-git-tree-sha1 = "9018aedb09217b20ee87798236ff8dfe784eb180"
+git-tree-sha1 = "7f763f42361a6117c05a64ff500706835f7355cc"
 llvm_version = "23"
 os = "macos"
 
     [[LLD.download]]
-    sha256 = "cc8ea743650b4d5683469a1e3b7a42b0119e823fc430fdd05223873acdac40e1"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.aarch64-apple-darwin-llvm_version+23.tar.gz"
+    sha256 = "ab6af4f85fe9816d0fd39a8ff13ed4b0f91f9a3bf9180c3fc75bc67a28b008a8"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.aarch64-apple-darwin-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6a0621956a53ca29909e1b0422528e60e38e25b1"
+git-tree-sha1 = "0ebe839327e0115b5361a21126197db91ddd1028"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "50fb1dcaaed9002ccdfdb718ff3278e0823cb001e3b62cc5ccb228426052df1a"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.aarch64-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "a3df6861b311cc2a761b89f550b391cd412581e31f3ff2cfa8756b197cfa7c76"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.aarch64-linux-gnu-cxx11-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8accb93d11b90c55f2fb1db81e285c2daaa44f66"
+git-tree-sha1 = "b1cdda8777339b480d19c059d9e750c8ec0a1b83"
 libc = "musl"
 llvm_version = "23"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "2652b1e06968d7d5f8cbbd375f80874ad4f0280846d0ae59c2d93f5168302430"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.aarch64-linux-musl-cxx11-llvm_version+23.tar.gz"
+    sha256 = "e4ef3bc79a7269f4d3cc4c2d521b959b1471bcbdd9b47d0517b6c37ad0936e3b"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.aarch64-linux-musl-cxx11-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "aarch64"
-git-tree-sha1 = "296c6b4fe85888961cf7bfcfde9e83be3d16a75f"
+git-tree-sha1 = "c00762bd242e9260141f629d89e54b7b3a642201"
 llvm_version = "23"
 os = "freebsd"
 
     [[LLD.download]]
-    sha256 = "b8625c5fc079692c4333ebd6f6715885a7318a8ebe179ca5a1a9f26dab622338"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.aarch64-unknown-freebsd-llvm_version+23.tar.gz"
+    sha256 = "2c4503b78b32de19d9cd6ceb71f6dbd08489447aa862cd231501310f7a08837e"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.aarch64-unknown-freebsd-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5b5e38e387ff6564afb67486700debbc0760c648"
+git-tree-sha1 = "2927daeeaa79ea7ab8a5df64ed595bebb481b28d"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "f45027c44667932be5530ea29ffc1e67fce5e06f843d1d92cef88ecd10ab91de"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.armv6l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "176061dc75ff4bc659164ec5d729fd888f135756d064b72bb3c9892458ae7f55"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.armv6l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f9c995953db4f7131c897c7d4c29753935eafa65"
+git-tree-sha1 = "79f2dc1b0c9b937f04e19b55324a1b648eaabc8d"
 libc = "musl"
 llvm_version = "23"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "8357d88178ed53a0c6e72bd348c4defdbc3019a0a6c6587132deb78fb0342b02"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.armv6l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "89e30a931109d6a8a5b3a1b7d5a6009b21f00b8dccd9d4db59f4b28b8a043d55"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.armv6l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b423569e6032682439724f5e8ea8b3ab691ce3a3"
+git-tree-sha1 = "2491747fcafd7f9578b136659b17e764517be169"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "ef0fa8cd37f670b293cc58d73a8dbec24dadf357c4096449672e84e4276d0b63"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.armv7l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "7ec98685403717f8b79d24d4dffef5421c4f6ba5a08025a2dde2d0a1709e37c7"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.armv7l-linux-gnueabihf-cxx11-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "74c3f9e2c981ed8846485edf73d43a0b6744507f"
+git-tree-sha1 = "3783d42f8b9e3cec056231a2f9c71c704642bd00"
 libc = "musl"
 llvm_version = "23"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "913bab9ec465848a6b022814aafe718d74992a1104b5dcbb9ca096d0444aec8c"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.armv7l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
+    sha256 = "463c2bccc04f8ca5ac5b1d9c0389546fab59c16988fba0c8b13ace6dea64a189"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.armv7l-linux-musleabihf-cxx11-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d5b953839c5389a897814a7fb055e990e4322839"
+git-tree-sha1 = "ca4ea58f9314780d766189d7dd7e2732717e5294"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "9af172882ea2b0ae9d497e2f7b4c994b09bc391889d8758866e9f9fe8b0b975e"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.i686-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "008ce9bd0fbd9580977f13cc791068305cb92d8d07697e7862063aeb6f233ce9"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.i686-linux-gnu-cxx11-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8d0cb94f5f954d20a410fdb64377d1170b0b6e89"
+git-tree-sha1 = "d9cd0985e5c5886f08910df2defefec2c4322d2f"
 llvm_version = "23"
 os = "windows"
 
     [[LLD.download]]
-    sha256 = "9c97b55f770c56e8176d78355f317553092718a4e1f20f862e441d5a2d4fc40b"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.i686-w64-mingw32-cxx11-llvm_version+23.tar.gz"
+    sha256 = "03406e447703d71922e284fea056ed51e182003f756171f05dac231e15bcfbcb"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.i686-w64-mingw32-cxx11-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6ec5c2d34a36d06a0174ede1736e4b77cb04bde4"
+git-tree-sha1 = "30219c116802003571dd72e2ea925d1ab205fd54"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "d642fcbba691271bebafd9559bb1878824240a43b2fc4d3a610828a44550119d"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.powerpc64le-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "445e86c77432ea1ebff67b3f06b1dfbc549fff9d4142980f7926dd62bf348ea2"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.powerpc64le-linux-gnu-cxx11-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9a28f6679d6e58a1ab028d4bdc0dccfb5a485eb3"
+git-tree-sha1 = "d4b7a6713c54446b45a1bd5aa4730431173394c7"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "0a10f83016fc023cd4aeae735c1c5a39c27edbc17a4091cb80bc0259848a2584"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.riscv64-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "a08f473865fc5ead2dd5e7700f8ad53c955ec22f576d9f022c56952c060a9718"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.riscv64-linux-gnu-cxx11-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "x86_64"
-git-tree-sha1 = "537522fb9d9489246bf65dc7054c78c55e83ffc9"
+git-tree-sha1 = "3f3e6c8b8380532d96d1c6b22108120bf5bb584a"
 llvm_version = "23"
 os = "macos"
 
     [[LLD.download]]
-    sha256 = "6ab85675492fbfcd23f79aae1c8aa5eb776d0036ce07f71dbd36177c4ecea435"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.x86_64-apple-darwin-llvm_version+23.tar.gz"
+    sha256 = "ff555523d9100b6cb2c84dd0992a1553ef523a4b1529902af0d808654801af7c"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.x86_64-apple-darwin-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b4ff35c83dbd10d59d5dddd10ca9b1fb4322bf3a"
+git-tree-sha1 = "45acd382b8eef970d9edc12ce9ca7eb18201f720"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "f004deac7dd45dd05f70b3ccc861b3454c72268456b7c19cd3833c4bede562b8"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.x86_64-linux-gnu-cxx11-llvm_version+23.tar.gz"
+    sha256 = "dfdf52c2193a187046cca54eec59b35f9f5fce4b57c9221ed5ab02c820c89dcf"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.x86_64-linux-gnu-cxx11-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b4ff35c83dbd10d59d5dddd10ca9b1fb4322bf3a"
+git-tree-sha1 = "45acd382b8eef970d9edc12ce9ca7eb18201f720"
 libc = "glibc"
 llvm_version = "23"
 os = "linux"
 sanitize = "memory"
 
     [[LLD.download]]
-    sha256 = "f004deac7dd45dd05f70b3ccc861b3454c72268456b7c19cd3833c4bede562b8"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.tar.gz"
+    sha256 = "dfdf52c2193a187046cca54eec59b35f9f5fce4b57c9221ed5ab02c820c89dcf"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "48f7e0bf5973f5001cd6633f15510e46d869a26a"
+git-tree-sha1 = "e21844b4167251427007612e4c36bd61a0923ad0"
 libc = "musl"
 llvm_version = "23"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "d743b323b16a1f7fa55245b2b1e00a41cfa9f138eea5846ca8fc2cc9b1ad0ea6"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.x86_64-linux-musl-cxx11-llvm_version+23.tar.gz"
+    sha256 = "19c97ba58e80f5ed0b91caf96589c165382a533496c47c04aa694b4329317e98"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.x86_64-linux-musl-cxx11-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "x86_64"
-git-tree-sha1 = "bdf5fc7d36998284e1e5e9c6d6db1fa29eff91f2"
+git-tree-sha1 = "5bb1213095354a4ed61cdef3255370ca66e5fbd3"
 llvm_version = "23"
 os = "freebsd"
 
     [[LLD.download]]
-    sha256 = "c0fa72478d11f75f116a823c5e486cf74e7a2e8f9d04a232670ff55ff3f2fc43"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.x86_64-unknown-freebsd-llvm_version+23.tar.gz"
+    sha256 = "27fc1c97b9a8cbe88146b4b47c7559fdb46db4925a654fd6bac241239936ea6e"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.x86_64-unknown-freebsd-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6fa6e45f5cb722acd323a440c59e6545990a091b"
+git-tree-sha1 = "2ddeb4a96f2d5b4d6160b003a32d7bf1d360fc64"
 llvm_version = "23"
 os = "windows"
 
     [[LLD.download]]
-    sha256 = "f355c678c23cd2c84ebff2babd4b81cb2d9fa4a9802246290c0aa5095d5722a0"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.x86_64-w64-mingw32-cxx11-llvm_version+23.tar.gz"
+    sha256 = "f1f009aa605e8625d777e3abdec4797b53d3af9113fcb42ffd3431dd9d24776f"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.x86_64-w64-mingw32-cxx11-llvm_version+23.tar.gz"
 [[LLD]]
 arch = "aarch64"
-git-tree-sha1 = "16f83b57ed652fe2617ec4a83db1ccd1062d5746"
+git-tree-sha1 = "33c7a6e421258e070b9c0df1082c71de249f9d22"
 llvm_version = "23.asserts"
 os = "macos"
 
     [[LLD.download]]
-    sha256 = "3d74ec2f08b2c345e1cd66631c2d4d4f6140019cc774d8426f767729478aa40c"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.aarch64-apple-darwin-llvm_version+23.asserts.tar.gz"
+    sha256 = "d506b37caeddc81c8faa1744422a273321c272b1416ff8bf0bd09e30a05f2cbb"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.aarch64-apple-darwin-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4c79ffd87fecac4f82dce0c0f6586e0eb21181ba"
+git-tree-sha1 = "d1bb682a38bf50f6406f0a8fbfade338da131207"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "43836d50729a34fb1fb895a01f8b77a5328c9fd8e85734b7222471eef9de45a7"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.aarch64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "ef8aba0f7548d2ba2b786c5b00c573722e3d7979d641cebb199f733a48de0d57"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.aarch64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "246a35f3811a6745636e116cc8fee511538c7347"
+git-tree-sha1 = "82168f25d7ac4bded95085be087192152388f80b"
 libc = "musl"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "da579a17e45b4e719cb66846bcc0a56d921f30824965323cdf731da405b73a63"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.aarch64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "ff31e3f46d9a6d0e32c24487eaf7c779042a9f2fbfbdb141ee0cabf949aa6871"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.aarch64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "aarch64"
-git-tree-sha1 = "c63a54472fc310e3589862ce03250973ac738ce5"
+git-tree-sha1 = "fb39fc0af2eb75abcc040aea4ffe15d2531cf4b2"
 llvm_version = "23.asserts"
 os = "freebsd"
 
     [[LLD.download]]
-    sha256 = "b5b0616020e9c64d9230b75e340f9c5f2e3eccebf90262c6f350e8a00b99600c"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.aarch64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
+    sha256 = "335e9dc300f6234fcd549f3295dbe5867ac25fa3ec4f70e409e91c4586cf2f36"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.aarch64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "955dbf395a5fcc1f6045f06847819b1c0e35c3bd"
+git-tree-sha1 = "7ae714b581bdf80b0a7612782de4c7f631b046e0"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "ad6a04471c746d11068dabf63efdbdfd1b0a1fb202bbb93f57bc0ae140fc3998"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.armv6l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "9adb6815fd9ef96285cc3a3413ef1aeeed2e6ae4a4fb4a999110401a2d22278e"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.armv6l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "301fb95e0bacfef2ee2ee13322358ccfe5532a42"
+git-tree-sha1 = "86fbc207bfb3dbd8071ecaf5da8d586a9670d8bb"
 libc = "musl"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "11ca5f74b2ecb6e3da17da149b50ee6f6717b3fb2e658a0bbaed7c7e2943afa9"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.armv6l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "ffd1a6dca39affc72608a130dfa843f2559f9bfc5c534ff436389f273cc30044"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.armv6l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c2da3c01380b611618f60c977e831fc595801722"
+git-tree-sha1 = "e401746b2d0a4d482ced7520b336f1c4b2bd7085"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "2084543c4216fc89e8f49ed2ba42f11ee50b75bfcf43755ff238504e014ce082"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.armv7l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "d5bf93baa0826c60e84e91f1548b8bf76ac2e5a4eb4f69b1ca53a2c580ad8c58"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.armv7l-linux-gnueabihf-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7c3bb6fd80469d0aaa611b166b6ade9b39399638"
+git-tree-sha1 = "c29f3c588019103cf85199f65880b0ed2ce4bbf9"
 libc = "musl"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "66cb3c683b555a1efc40fdcf5bf6aade6beb9f501c1822d598a037c273e57ac8"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.armv7l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "0d5d5596625302d408d59fd2336354d4ce485f3ea7ffed8f630c3a46d58ea29c"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.armv7l-linux-musleabihf-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "fb9132c2438edb076795860ce72aaab4ff6a8e07"
+git-tree-sha1 = "df9910e3169afd0f557746b25708fb3874f2228e"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "b1d4f4eb5ac6f67868e7f9b90a42cecd61d74b0bee329e09e5d6949f1d705dfd"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.i686-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "fa90bf85150b130600bdbed01c346c364140499dc927756d240bdca5743b310c"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.i686-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1665e1382e8b684fa4078f665956fc6df29e8b90"
+git-tree-sha1 = "65266ed614043feac66e45e9b2a2bef8b9b6b440"
 llvm_version = "23.asserts"
 os = "windows"
 
     [[LLD.download]]
-    sha256 = "5408e2d97b9adfffd48c2aa683f5c5f7ba4f7a1cae81b6d6ce67bf85521b9b09"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.i686-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "9bf275916ee8569b5ee00514e5b87e1d821c1c32d99bb8922fc744f63235daac"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.i686-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0ef6b481a15c7f4b22fb7e8defc837e3fd3058ff"
+git-tree-sha1 = "bd5188fe82c6b17b7cdcef5ff8b1bd2213efe9f8"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "3f27539ad701d2177abc67d704a0dbb026f3c68b89876a5d31aa1cb01b843c1d"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.powerpc64le-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "dba42191b094350a0daa32c136690a89e40330730474c533bfda45752719dbfd"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.powerpc64le-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a6be256d9eaed2da95217951457f3cf9ab586f8d"
+git-tree-sha1 = "87e083f8a0c140ae57b9054dd7dde3f04ab3879f"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "0f66ce796fb65ff88cbd48c606c1ed4c433caeb9c03791feef9f0d148737e0f1"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.riscv64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "1e2e738fe1f874705d424efc59991a6d58b39205a93c431171f51b540deba3d3"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.riscv64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "x86_64"
-git-tree-sha1 = "9d41b601097d385639faff7bb93c10c7a77ec7c9"
+git-tree-sha1 = "0e954c135b943a0b057ba8ebce6ce11edba2434e"
 llvm_version = "23.asserts"
 os = "macos"
 
     [[LLD.download]]
-    sha256 = "0a5b09e4c0dc6914441bf889c4f11cacd26a394e3b712def9f4165267ca52c14"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.x86_64-apple-darwin-llvm_version+23.asserts.tar.gz"
+    sha256 = "57aba78cbabd877bc4c02b3a0ed6d6cdd6566361a0227a01fc0890b995b8193d"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.x86_64-apple-darwin-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "fc2f182a7aa820e9df5cf41ba04c5adb6a28a629"
+git-tree-sha1 = "1b29795e44b2a586fc29d253bee81a398dddaf0f"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "edf55eff59196f46efe108ea9b27fa3846f620bbc5aee0344a4c7f9980e67d44"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.x86_64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "b6f8b6ea4146f8751d89604fd8b6d17a39283d4d4472e6566b5e3979611814e3"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.x86_64-linux-gnu-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "fc2f182a7aa820e9df5cf41ba04c5adb6a28a629"
+git-tree-sha1 = "1b29795e44b2a586fc29d253bee81a398dddaf0f"
 libc = "glibc"
 llvm_version = "23.asserts"
 os = "linux"
 sanitize = "memory"
 
     [[LLD.download]]
-    sha256 = "edf55eff59196f46efe108ea9b27fa3846f620bbc5aee0344a4c7f9980e67d44"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.asserts.tar.gz"
+    sha256 = "b6f8b6ea4146f8751d89604fd8b6d17a39283d4d4472e6566b5e3979611814e3"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.x86_64-linux-gnu-cxx11-sanitize+memory-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3d5525282ff7e2893187761b6ee6e97bf3af9036"
+git-tree-sha1 = "ca45605d1fbc183f5beadcb66994408add514bc9"
 libc = "musl"
 llvm_version = "23.asserts"
 os = "linux"
 
     [[LLD.download]]
-    sha256 = "32de13c0def08c0d568c25e8d902e56ec39b11ae68aa7832ea1d932fa4d69a29"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.x86_64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "44d727d6bbed7b321a786b015f4491e098a9a444c3b627cf396a5e673a11e0d8"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.x86_64-linux-musl-cxx11-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "x86_64"
-git-tree-sha1 = "b7c2709a225d2c21f844cf532ba2775f7f511605"
+git-tree-sha1 = "7cade4646e349e079c6d68e1b47c0fbfce6ad42a"
 llvm_version = "23.asserts"
 os = "freebsd"
 
     [[LLD.download]]
-    sha256 = "a9e3b2eb8dc6ff269abfd32811655ad841f6482a8b7acd5b56ad8e41850ceb79"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.x86_64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
+    sha256 = "dc3788d548ad4a225ec27b6e655cce050a78672ce4c60ce4fb478477f6567e85"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.x86_64-unknown-freebsd-llvm_version+23.asserts.tar.gz"
 [[LLD]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "410aa067b0adf68e2d8700e7bcf6e163710b9922"
+git-tree-sha1 = "df4171b3b5372e130b057b523f8994f5e0f4849b"
 llvm_version = "23.asserts"
 os = "windows"
 
     [[LLD.download]]
-    sha256 = "7901886d46dc31d1bea9510017f9d5f560c3386ef2b0808c5fcbba61180cc71f"
-    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+1/LLD.v23.1.4.x86_64-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
+    sha256 = "883e7dfce24c0a90d0cbb73a72539ef9c256933c0ca6b69c98bdb19c2b78c633"
+    url = "https://github.com/JuliaBinaryWrappers/LLD_jll.jl/releases/download/LLD-v23.1.4+2/LLD.v23.1.4.x86_64-w64-mingw32-cxx11-llvm_version+23.asserts.tar.gz"
