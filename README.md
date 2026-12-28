@@ -1,4 +1,4 @@
-# `LLD_jll.jl` (v18.1.7+7)
+# `LLD_jll.jl` (v18.1.7+8)
 
 [![deps](https://juliahub.com/docs/LLD_jll/deps.svg)](https://juliahub.com/ui/Packages/General/LLD_jll/)
 
